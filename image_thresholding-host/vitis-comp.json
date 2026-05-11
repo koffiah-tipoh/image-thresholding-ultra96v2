@@ -1,0 +1,32 @@
+{
+  "name": "image_thresholding-host",
+  "type": "HOST",
+  "platform": "/home/koffiah/Resources/Boards/Ultra96v2/BSP/2024.1/vitis-platform-v2/u96v2_sbc_base_2024_1-vitis-platform/export/u96v2_sbc_base_2024_1-vitis-platform/u96v2_sbc_base_2024_1-vitis-platform.xpfm",
+  "domain": "linux_psu_cortexa53",
+  "cpuInstance": "cortex-a53",
+  "cpuType": "cortex-a53",
+  "os": "linux",
+  "sysroot": "/home/koffiah/Resources/Boards/Ultra96v2/BSP/2024.1/u96v2_sbc_base_2024_1/components/linux/sysroots/cortexa72-cortexa53-xilinx-linux",
+  "configuration": {
+    "componentType": "HOST",
+    "hostToolchainConfigurations": [
+      {
+        "configId": "default",
+        "compilerSymbols": [],
+        "compilerIncludes": [],
+        "compilerOptions": [],
+        "linkerLibraries": [],
+        "linkerLibraryPaths": [],
+        "linkerOptions": [],
+        "x86CompilerSymbols": [],
+        "x86CompilerIncludes": [],
+        "x86CompilerOptions": [],
+        "x86LinkerLibraries": [],
+        "x86LinkerLibraryPaths": [],
+        "x86LinkerOptions": []
+      }
+    ]
+  },
+  "domainRealName": "linux_psu_cortexa53",
+  "applicationFlow": "EMBEDDED_ACCEL"
+}

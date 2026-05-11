@@ -1,0 +1,11 @@
+{
+  "name": "image_thresholding-krnl",
+  "type": "HLS",
+  "configuration": {
+    "componentType": "HLS",
+    "configFiles": [
+      "hls_config.cfg"
+    ],
+    "work_dir": "image_thresholding-krnl"
+  }
+}

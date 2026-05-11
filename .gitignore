@@ -1,0 +1,52 @@
+# Hardware build (3.9GB)
+system_project/build/
+
+# Host build artifacts
+image_thresholding-host/build/
+image_thresholding-host/_ide/
+
+# Kernel build artifacts
+image_thresholding-krnl/image_thresholding-krnl/hls/
+image_thresholding-krnl/image_thresholding-krnl/*.xo
+image_thresholding-krnl/image_thresholding-krnl/reports/
+
+# General build artifacts
+_ide/
+_x/
+build/
+*.xclbin
+*.xo
+*.ltx
+*.wdb
+*.run_summary
+emconfig.json
+*.rpt
+*.jou
+*.log
+
+# Xilinx temp
+.Xil/
+.ipcache/
+.wsdata/
+.autopilot/
+__pycache__/
+*.pyc
+
+# Clangd cache
+.cache/
+**/.cache/
+*.idx
+
+# Analyzer and lock files
+.analyzer_session.json
+.lock
+
+# Compiled summaries
+*.hlscompile_summary
+*.hlsrun_package_summary
+
+# Logs directory (many files, generated)
+logs/
+
+# Compile commands (generated)
+compile_commands.json
