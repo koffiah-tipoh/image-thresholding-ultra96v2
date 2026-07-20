@@ -6,14 +6,14 @@ extern "C" {
             unsigned int m,
             unsigned int threshold,
             unsigned int maxVal) {
-        #pragma HLS INTERFACE m_axi     port=input_image  offset=slave bundle=gmem0
-        #pragma HLS INTERFACE m_axi     port=output_image offset=slave bundle=gmem1
-        #pragma HLS INTERFACE s_axilite port=input_image
-        #pragma HLS INTERFACE s_axilite port=output_image
-        #pragma HLS INTERFACE s_axilite port=n
-        #pragma HLS INTERFACE s_axilite port=m
-        #pragma HLS INTERFACE s_axilite port=threshold
-        #pragma HLS INTERFACE s_axilite port=maxVal
+        #pragma HLS INTERFACE m_axi     port=input_image  offset=slave bundle=gmem0 depth=1024
+        #pragma HLS INTERFACE m_axi     port=output_image offset=slave bundle=gmem1 depth=1024
+        #pragma HLS INTERFACE s_axilite port=input_image bundle=control
+        #pragma HLS INTERFACE s_axilite port=output_image bundle=control
+        #pragma HLS INTERFACE s_axilite port=n bundle=control
+        #pragma HLS INTERFACE s_axilite port=m bundle=control
+        #pragma HLS INTERFACE s_axilite port=threshold bundle=control
+        #pragma HLS INTERFACE s_axilite port=maxVal bundle=control
         #pragma HLS INTERFACE s_axilite port=return bundle=control
 
         const unsigned int size = n * m;
